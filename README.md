@@ -1,4 +1,4 @@
-# 🧠 Deep Learning Tutorial - PyTorch
+# Deep Learning Tutorial - PyTorch
 
 A comprehensive deep learning tutorial from fundamentals to Kaggle competitions. Features interactive web-based design covering the complete learning path from environment setup to practical projects.
 
